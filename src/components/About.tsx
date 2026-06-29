@@ -9,8 +9,8 @@ const pillars = [
   },
   {
     icon: TrendingUp,
-    title: 'Financial Oversight',
-    desc: 'Budgeting, forecasting, cash flow monitoring, and liaison with external auditors.',
+    title: 'Budget & Finance Support',
+    desc: 'Supporting budgeting, cash flow monitoring, documentation, and liaison with external auditors.',
   },
   {
     icon: Briefcase,
@@ -47,10 +47,10 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-start mb-16">
             <div>
               <p className="text-slate-600 text-lg leading-relaxed mb-5">
-                Strategic HR, Administrative &amp; Financial Lead with <strong className="text-slate-800">10+ years</strong> of progressive experience across sports management, education, and corporate sectors.
+                Strategic HR, Administrative <strong className="text-slate-800">10+ years</strong> of progressive experience across sports management, education, and corporate sectors.
               </p>
               <p className="text-slate-600 leading-relaxed mb-5">
-                Proven track record in building HR departments from scratch, leading cross-functional teams, managing budgets, overseeing financial operations, and driving organisational efficiency.
+                Proven track record in building HR departments from scratch, leading cross-functional teams, managing budgets, and providing administrative support to finance operations while driving organisational efficiency.
               </p>
               <p className="text-slate-600 leading-relaxed">
                 A certified HR professional (FCIHRM, FCIPM) with deep expertise in talent acquisition, employee relations, performance management, and organisational development.

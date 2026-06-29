@@ -27,9 +27,12 @@ export default function Navbar() {
       }`}
     >
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <span className="font-serif text-white font-semibold text-lg tracking-wide">
-          O. A. Oriogun
-        </span>
+        <a
+          href="#home"
+          className="font-serif text-white font-semibold text-lg tracking-wide hover:text-teal-400 transition-colors duration-200"
+       >
+        O. A. Oriogun
+      </a>
 
         {/* Desktop links */}
         <ul className="hidden md:flex gap-8">

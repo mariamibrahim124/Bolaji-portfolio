@@ -2,7 +2,9 @@ import { Mail, Phone, MapPin, Linkedin, ChevronDown } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-slate-900">
+    <section 
+    id="home"
+     className="relative min-h-screen flex items-center justify-center overflow-hidden bg-slate-900">
       {/* Background texture */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_#0f766e22_0%,_transparent_60%),radial-gradient(ellipse_at_bottom_left,_#1e3a8a22_0%,_transparent_60%)]" />
       <div
@@ -15,7 +17,7 @@ export default function Hero() {
 
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         {/* Profile photo */}
-        <div className="mb-8 flex justify-center">
+        <div className="mb-8  mt-10 flex justify-center">
           <div className="relative">
             <img
               src="/WhatsApp_Image_2026-05-30_at_11.40.08_PM.jpeg"
@@ -39,7 +41,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-slate-300 text-lg md:text-xl font-light mt-6 mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in-up animate-delay-100">
-          Strategic HR, Administrative &amp; Financial Lead &mdash; building people-first organisations with 10+ years of expertise across corporate, sports, and education sectors.
+          Strategic HR, Administrative &mdash; building people-first organisations with 10+ years of expertise across corporate, sports, and education sectors.
         </p>
 
         {/* Contact chips */}

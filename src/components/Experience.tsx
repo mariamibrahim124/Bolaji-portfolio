@@ -3,7 +3,7 @@ import { Calendar, Building2 } from 'lucide-react';
 
 const jobs = [
   {
-    title: 'Human Resources, Administrative & Financial Lead',
+    title: 'Human Resources, Administrative Lead',
     company: 'Nilayo Sports Management Limited',
     period: 'Oct 2019 – Present',
     current: true,
@@ -11,8 +11,8 @@ const jobs = [
       'Founded and structured the HR department from the ground up, aligning people strategy with the company\'s mission and vision.',
       'Oversee full-cycle HR operations: recruitment, onboarding, performance appraisal, and employee relations.',
       'Manage budgets, control inventories, and optimize resource allocation to improve cost efficiency.',
-      'Oversee financial operations including budgeting, forecasting, reporting, and cash flow monitoring.',
-      'Liaise with external auditors and financial institutions to ensure compliance and accurate reporting.',
+      'Provide administrative support to the Finance Department, assisting with budgeting, financial reporting, and cash flow monitoring.',
+      'Liaise with the finance team, external auditors, and financial institutions to support compliance and accurate financial documentation.',
       'Developed staff training programs and streamlined vendor partnerships for timely project delivery.',
     ],
   },
